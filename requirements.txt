@@ -1,0 +1,10 @@
+ollama
+chromadb
+pymupdf4llm
+streamlit
+markdown
+pyttsx3
+faster-whisper
+imageio-ffmpeg
+pillow
+python-pptx

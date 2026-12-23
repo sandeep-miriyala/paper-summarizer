@@ -1,0 +1,6 @@
+venv/
+db/
+summaries/
+notes/
+__pycache__/
+*.pdf
