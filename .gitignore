@@ -1,6 +1,6 @@
 venv/
 db/
-summaries/
 notes/
+summaries/
 __pycache__/
 *.pdf

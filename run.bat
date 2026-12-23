@@ -6,5 +6,5 @@ call ollama pull llama3.1:8b || (echo Could not download model. Is Ollama open? 
 call ollama pull nomic-embed-text || (pause & exit /b 1)
 if not exist venv python -m venv venv
 venv\Scripts\python -m pip install -r requirements.txt || (pause & exit /b 1)
-venv\Scripts\python -m streamlit run app.py --browser.gatherUsageStats false
+venv\Scripts\python -m streamlit run app.py --server.address localhost --browser.gatherUsageStats false
 pause
